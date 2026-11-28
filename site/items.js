@@ -102,7 +102,7 @@ window.WISHLIST_ITEMS = [
     whyThis: "I chose these because they are SATA drives that work in nearly every desktop I flip, in a size big enough for a full Windows install, some games, and software.",
     substitutes: "Any 2.5-inch SATA SSD of 240GB or larger that is in good health.",
     unacceptable: "Drives with poor health, or very small drives.",
-    notes: "Three listings, so pick whichever is available. Used drives are fine, and any brand works.", link: "https://www.ebay.com/itm/920194012229" },
+    notes: "Three listings, so pick whichever is available.", link: "https://www.ebay.com/itm/920194012229" },
 
   { id: "psu-tester", name: "8-in-1 ATX Power Supply Tester (LCD)", short: "PSU tester", tagline: "ATX power supply tester with LCD",
     images: ["https://m.media-amazon.com/images/I/7177m9v4lkL._AC_SL1500_.jpg",
