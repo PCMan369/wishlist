@@ -98,8 +98,8 @@ window.WISHLIST_ITEMS = [
       { name: "eBay: Netac 512GB, new", price: "$73.00", link: "https://www.ebay.com/itm/313575258433" }
     ],
     version: [["Type", "2.5-inch SATA SSD"], ["Size", "500 to 512GB"]],
-    why: "A reliable drive that I know works lets me quickly test boot and install problems on machines I am flipping, without guessing whether the machine or the drive is at fault.",
-    whyThis: "I chose these because they are SATA drives that work in nearly every desktop and laptop I flip, in a size big enough for a full Windows install and test.",
+    why: "A spare drive that I know works lets me use it for troubleshooting. It also saves time when testing PCs before selling, because I can have everything preinstalled on it.",
+    whyThis: "I chose these because they are SATA drives that work in nearly every desktop I flip, in a size big enough for a full Windows install, some games, and software.",
     substitutes: "Any 2.5-inch SATA SSD of 240GB or larger that is in good health.",
     unacceptable: "Drives with poor health, or very small drives.",
     notes: "Three listings, so pick whichever is available. Used Samsung drives are fine.", link: "https://www.ebay.com/itm/920194012229" },
