@@ -87,7 +87,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Any wired, weak, or used model.",
     notes: "Cyber Monday deal: $44.99, 44% off the list price of $79.99.", link: "https://a.co/d/042eOTYC" },
 
-  { id: "test-ssd", name: "500GB SATA SSD (known-good test drive)", short: "500GB SATA SSD", tagline: "For testing and wiping drives",
+  { id: "test-ssd", name: "500GB SATA SSD (known-good test drive)", short: "500GB SATA SSD", tagline: "For troubleshooting and testing",
     images: ["https://i.ebayimg.com/images/g/C3MAAeSwFD1rCqs-/s-l1600.jpg",
       "https://i.ebayimg.com/images/g/IjsAAeSwXRNq9mJT/s-l400.jpg",
       "https://i.ebayimg.com/images/g/HsUAAOSwLBJju852/s-l1600.jpg"],
@@ -102,7 +102,7 @@ window.WISHLIST_ITEMS = [
     whyThis: "I chose these because they are SATA drives that work in nearly every desktop I flip, in a size big enough for a full Windows install, some games, and software.",
     substitutes: "Any 2.5-inch SATA SSD of 240GB or larger that is in good health.",
     unacceptable: "Drives with poor health, or very small drives.",
-    notes: "Three listings, so pick whichever is available. Used Samsung drives are fine.", link: "https://www.ebay.com/itm/920194012229" },
+    notes: "Three listings, so pick whichever is available. Used drives are fine, and any brand works.", link: "https://www.ebay.com/itm/920194012229" },
 
   { id: "psu-tester", name: "8-in-1 ATX Power Supply Tester (LCD)", short: "PSU tester", tagline: "ATX power supply tester with LCD",
     images: ["https://m.media-amazon.com/images/I/7177m9v4lkL._AC_SL1500_.jpg",
