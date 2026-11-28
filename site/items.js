@@ -149,7 +149,7 @@ window.WISHLIST_ITEMS = [
     price: "$23.19", priority: "standard",
     stores: [{ name: "Amazon", price: "$23.19", link: "https://a.co/d/0fss1UfA" }],
     version: [["Supports", "M.2 NVMe, M.2 SATA, 2.5-inch SATA SSD and HDD"], ["Speed", "Up to 10Gbps (NVMe), 6Gbps (SATA)"], ["Includes", "USB-C cable, Y power cable, USB-A adapter"]],
-    why: "It lets me plug in drives from computers I am flipping to check them and wipe them without installing them. One adapter handles nearly every kind of drive I run into.",
+    why: "I can use this to install Windows on SSDs before installing them in computers, and I need this so I can use the 500GB SATA SSD also on my list.",
     whyThis: "I chose this one because it handles both NVMe and SATA drives, and it is a Cyber Monday deal (20% off).",
     substitutes: "Any USB adapter or dock that supports both NVMe and 2.5-inch SATA drives at USB 3.0 speeds or faster.",
     unacceptable: "Adapters that support only one drive type, or only USB 2.0 speeds.",
