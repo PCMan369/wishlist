@@ -156,6 +156,9 @@ window.WISHLIST_ITEMS = [
     notes: "Cyber Monday deal: $23.19, 20% off the typical $28.99.", link: "https://a.co/d/0fss1UfA" },
 
   { id: "thermal-pads", name: "Aairhut 13 W/mK Thermal Pads, 4-Pack Assorted Thicknesses (100 x 100 mm)", short: "Aairhut thermal pads", tagline: "13 W/mK, 0.5 to 2mm assortment", badge: "Cyber Monday deal",
+    images: ["https://m.media-amazon.com/images/I/61mxayD8A+L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71MnAtpP4fL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71tVs1PIjPL._AC_SL1500_.jpg"],
     price: "$15.19", priority: "standard",
     stores: [{ name: "Amazon", price: "$15.19", link: "https://a.co/d/0cQwjJ2A" }],
     version: [["Rating", "13 W/mK"], ["Pack", "4 pads, 100 x 100 mm"], ["Thicknesses", "0.5mm, 1mm, 1.5mm, 2mm"]],
