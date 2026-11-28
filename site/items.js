@@ -137,7 +137,7 @@ window.WISHLIST_ITEMS = [
     stores: [{ name: "Amazon", price: "$28.89", link: "https://a.co/d/0iPGNyLy" }],
     version: [["Capacity", "64GB each"], ["Pack", "3 drives"], ["Interface", "USB 3.2 (Type-A)"]],
     why: "I use these for Windows installers, test tools, and more. Having several lets me test different machines without erasing one over and over. Plus, my current ones seem to be failing.",
-    whyThis: "I chose this pack because it is a Cyber Monday deal (15% off, about $9.63 per drive) and 64GB is plenty for installers.",
+    whyThis: "I chose this pack because it is a great price per drive, plenty of them, and 64GB is more than enough for installers.",
     substitutes: "Any 32 to 64GB USB 3.0 or newer drives from a known brand, in a pack of two or more.",
     unacceptable: "USB 2.0 drives or no-name brands.",
     notes: "Cyber Monday deal: $28.89, 15% off the list price of $33.99.", link: "https://a.co/d/0iPGNyLy" },
