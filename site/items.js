@@ -118,9 +118,9 @@ window.WISHLIST_ITEMS = [
     notes: "", link: "https://a.co/d/0bPKiOpE" },
 
   { id: "spare-psu", name: "Apevia Prestige 600W 80 Plus Gold Power Supply (ATX-PR600W)", short: "Apevia 600W PSU", tagline: "600W, 80 Plus Gold",
-    images: ["https://m.media-amazon.com/images/I/61zlrRfNtFL._AC_SX355_.jpg",
-      "https://m.media-amazon.com/images/I/61dUM29HfNL._AC_SY355_.jpg",
-      "https://m.media-amazon.com/images/I/518ecmMzOwL._AC_SY450_.jpg"],
+    images: ["https://m.media-amazon.com/images/I/61zlrRfNtFL._AC_SL1224_.jpg",
+      "https://m.media-amazon.com/images/I/61dUM29HfNL._AC_SL1388_.jpg",
+      "https://m.media-amazon.com/images/I/518ecmMzOwL._AC_SL1068_.jpg"],
     price: "$51.99", priority: "standard",
     stores: [{ name: "Amazon", price: "$51.99", link: "https://a.co/d/0ifaXZ7w" }],
     version: [["Model", "ATX-PR600W"], ["Power", "600W, 80 Plus Gold"], ["Connectors", "1 x 24-pin, 1 x 8-pin CPU, 4 x PCI-e 6+2, 4 x SATA"]],
