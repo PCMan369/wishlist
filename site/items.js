@@ -131,6 +131,8 @@ window.WISHLIST_ITEMS = [
     notes: "", link: "https://a.co/d/0ifaXZ7w" },
 
   { id: "usb-drives", name: "Lexar JumpDrive A30E 64GB USB 3.2 Flash Drive, 3-Pack", short: "Lexar 64GB drives", tagline: "3-pack, USB 3.2", badge: "Cyber Monday deal",
+    images: ["https://m.media-amazon.com/images/I/61nhW-Moj8L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61GYdNNhsSL._AC_SL1500_.jpg"],
     price: "$28.89", priority: "standard",
     stores: [{ name: "Amazon", price: "$28.89", link: "https://a.co/d/0iPGNyLy" }],
     version: [["Capacity", "64GB each"], ["Pack", "3 drives"], ["Interface", "USB 3.2 (Type-A)"]],
