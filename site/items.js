@@ -162,10 +162,10 @@ window.WISHLIST_ITEMS = [
     price: "$15.19", priority: "standard",
     stores: [{ name: "Amazon", price: "$15.19", link: "https://a.co/d/0cQwjJ2A" }],
     version: [["Rating", "13 W/mK"], ["Pack", "4 pads, 100 x 100 mm"], ["Thicknesses", "0.5mm, 1mm, 1.5mm, 2mm"]],
-    why: "Graphics cards and laptops often need new thermal pads when I refurbish them, and the right thickness varies by model, so an assortment covers most jobs.",
-    whyThis: "I chose this set because it includes four common thicknesses at a good rating, and it is a Cyber Monday deal (20% off).",
+    why: "Graphics cards can often benefit from new thermal pads when I refurbish them, and the right thickness varies by model, so an assortment covers most jobs.",
+    whyThis: "I chose this set because it includes four common thicknesses at a good rating.",
     substitutes: "Any thermal pad assortment with a similar range of thicknesses and a rating of about 10 W/mK or higher.",
-    unacceptable: "Conductive pads, or very low-rated ones.",
+    unacceptable: "Conductive pads, or low-rated ones.",
     notes: "Cyber Monday deal: $15.19, 20% off the list price of $18.99.", link: "https://a.co/d/0cQwjJ2A" },
 
   { id: "tech-way", name: "325 Tech Way Industrial Park, Grants Pass, OR (Units C and D)", short: "325 Tech Way", tagline: "Industrial space for lease, Grants Pass, OR", badge: "Aspirational",
