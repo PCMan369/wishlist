@@ -105,9 +105,9 @@ window.WISHLIST_ITEMS = [
     notes: "Three listings, so pick whichever is available. Used Samsung drives are fine.", link: "https://www.ebay.com/itm/920194012229" },
 
   { id: "psu-tester", name: "8-in-1 ATX Power Supply Tester (LCD)", short: "PSU tester", tagline: "ATX power supply tester with LCD",
-    images: ["https://m.media-amazon.com/images/I/7177m9v4lkL._AC_SY355_.jpg",
-      "https://m.media-amazon.com/images/I/711XnMBCaiL._AC_SX355_.jpg",
-      "https://m.media-amazon.com/images/I/81x4dTERoIL._AC_SY355_.jpg"],
+    images: ["https://m.media-amazon.com/images/I/7177m9v4lkL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/711XnMBCaiL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81x4dTERoIL._AC_SL1500_.jpg"],
     price: "$15.99", priority: "standard",
     stores: [{ name: "Amazon", price: "$15.99", link: "https://a.co/d/0bPKiOpE" }],
     version: [["Connectors", "20/24-pin ATX, SATA, IDE, floppy, PCI-e 6/4-pin, EPS 8-pin"], ["Display", "1.8-inch LCD with voltages"]],
