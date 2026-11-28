@@ -114,7 +114,7 @@ window.WISHLIST_ITEMS = [
     why: "It checks whether a power supply works in seconds, so I can tell a bad PSU from a bad computer without building anything.",
     whyThis: "I chose this one because it has an LCD that shows the actual voltages and an alarm for out-of-range values, and it handles all the common connectors.",
     substitutes: "Any ATX PSU tester that shows voltages on a screen.",
-    unacceptable: "Testers with only indicator lights and no voltage readout.",
+    unacceptable: "Testers with only indicator lights or no voltage readout.",
     notes: "", link: "https://a.co/d/0bPKiOpE" },
 
   { id: "spare-psu", name: "Apevia Prestige 600W 80 Plus Gold Power Supply (ATX-PR600W)", short: "Apevia 600W PSU", tagline: "600W, 80 Plus Gold",
