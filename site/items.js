@@ -143,6 +143,9 @@ window.WISHLIST_ITEMS = [
     notes: "Cyber Monday deal: $28.89, 15% off.", link: "https://a.co/d/0iPGNyLy" },
 
   { id: "drive-adapter", name: "AOKO NVMe and SATA to USB-C Drive Adapter (M.2 and 2.5-inch)", short: "AOKO drive adapter", tagline: "NVMe, M.2 SATA and 2.5-inch SATA to USB", badge: "Cyber Monday deal",
+    images: ["https://m.media-amazon.com/images/I/61h8RffX0GL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61aY7iJOQbL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71o6AB8nVRL._AC_SL1500_.jpg"],
     price: "$23.19", priority: "standard",
     stores: [{ name: "Amazon", price: "$23.19", link: "https://a.co/d/0fss1UfA" }],
     version: [["Supports", "M.2 NVMe, M.2 SATA, 2.5-inch SATA SSD and HDD"], ["Speed", "Up to 10Gbps (NVMe), 6Gbps (SATA)"], ["Includes", "USB-C cable, Y power cable, USB-A adapter"]],
