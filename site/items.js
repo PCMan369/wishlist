@@ -140,7 +140,7 @@ window.WISHLIST_ITEMS = [
     whyThis: "I chose this pack because it is a Cyber Monday deal (15% off, about $9.63 per drive) and 64GB is plenty for installers.",
     substitutes: "Any 32 to 64GB USB 3.0 or newer drives from a known brand, in a pack of three or more.",
     unacceptable: "USB 2.0 drives or no-name brands.",
-    notes: "Cyber Monday deal: $28.89, 15% off.", link: "https://a.co/d/0iPGNyLy" },
+    notes: "Cyber Monday deal: $28.89, 15% off the list price of $33.99.", link: "https://a.co/d/0iPGNyLy" },
 
   { id: "drive-adapter", name: "AOKO NVMe and SATA to USB-C Drive Adapter (M.2 and 2.5-inch)", short: "AOKO drive adapter", tagline: "NVMe, M.2 SATA and 2.5-inch SATA to USB", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/61h8RffX0GL._AC_SL1500_.jpg",
