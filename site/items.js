@@ -125,7 +125,7 @@ window.WISHLIST_ITEMS = [
     stores: [{ name: "Amazon", price: "$51.99", link: "https://a.co/d/0ifaXZ7w" }],
     version: [["Model", "ATX-PR600W"], ["Power", "600W, 80 Plus Gold"], ["Connectors", "1 x 24-pin, 1 x 8-pin CPU, 4 x PCI-e 6+2, 4 x SATA"]],
     why: "A known-good spare lets me swap it into a machine that will not turn on and find out right away whether the old power supply is the problem.",
-    whyThis: "I chose this one because it is inexpensive, it is 80 Plus Gold, and 600W is enough for most of the computers I flip.",
+    whyThis: "I chose this one because it is a reliable budget unit, it is 80 Plus Gold, and 600W is enough for most of the computers I flip.",
     substitutes: "Any reliable 500W or greater ATX power supply from a known brand, 80 Plus Bronze or better.",
     unacceptable: "Used power supplies, or ones under 500W.",
     notes: "", link: "https://a.co/d/0ifaXZ7w" },
