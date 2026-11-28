@@ -87,6 +87,23 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Any wired, weak, or used model.",
     notes: "Black Friday price. Regular price is $79.99.", link: "https://a.co/d/042eOTYC" },
 
+  { id: "test-ssd", name: "500GB SATA SSD (known-good test drive)", short: "500GB SATA SSD", tagline: "For testing and wiping drives",
+    images: ["https://i.ebayimg.com/images/g/C3MAAeSwFD1rCqs-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/IjsAAeSwXRNq9mJT/s-l400.jpg",
+      "https://i.ebayimg.com/images/g/HsUAAOSwLBJju852/s-l1600.jpg"],
+    price: "$42.99", priority: "standard",
+    stores: [
+      { name: "eBay: Samsung 860 EVO 500GB, used", price: "$42.99", link: "https://www.ebay.com/itm/920194012229" },
+      { name: "eBay: Samsung 860 EVO 500GB, used", price: "$59.99", link: "https://www.ebay.com/itm/327453389763" },
+      { name: "eBay: Netac 512GB, new", price: "$73.00", link: "https://www.ebay.com/itm/313575258433" }
+    ],
+    version: [["Type", "2.5-inch SATA SSD"], ["Size", "500 to 512GB"]],
+    why: "A reliable drive that I know works lets me quickly test boot and install problems on machines I am flipping, without guessing whether the machine or the drive is at fault.",
+    whyThis: "I chose these because they are SATA drives that work in nearly every desktop and laptop I flip, in a size big enough for a full Windows install and test.",
+    substitutes: "Any 2.5-inch SATA SSD of 240GB or larger that is in good health.",
+    unacceptable: "Drives with poor health, or very small drives.",
+    notes: "Three listings, so pick whichever is available. Used Samsung drives are fine.", link: "https://www.ebay.com/itm/920194012229" },
+
   { id: "tech-way", name: "325 Tech Way Industrial Park, Grants Pass, OR (Units C and D)", short: "325 Tech Way", tagline: "Industrial space for lease, Grants Pass, OR", badge: "Aspirational",
     images: ["https://images1.loopnet.com/i2/IPj7i_A4xNAkFVOrPt9iAL3CDDHUsDThuwJ_LZaVUz4/112/image.jpg",
       "https://images1.loopnet.com/i2/0lIKkk5rIjQBiAMf8mslMxBrhO22p-uUuEzx6NpkO5w/117/image.jpg"],
