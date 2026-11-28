@@ -105,6 +105,9 @@ window.WISHLIST_ITEMS = [
     notes: "Three listings, so pick whichever is available. Used Samsung drives are fine.", link: "https://www.ebay.com/itm/920194012229" },
 
   { id: "psu-tester", name: "8-in-1 ATX Power Supply Tester (LCD)", short: "PSU tester", tagline: "ATX power supply tester with LCD",
+    images: ["https://m.media-amazon.com/images/I/7177m9v4lkL._AC_SY355_.jpg",
+      "https://m.media-amazon.com/images/I/711XnMBCaiL._AC_SX355_.jpg",
+      "https://m.media-amazon.com/images/I/81x4dTERoIL._AC_SY355_.jpg"],
     price: "$15.99", priority: "standard",
     stores: [{ name: "Amazon", price: "$15.99", link: "https://a.co/d/0bPKiOpE" }],
     version: [["Connectors", "20/24-pin ATX, SATA, IDE, floppy, PCI-e 6/4-pin, EPS 8-pin"], ["Display", "1.8-inch LCD with voltages"]],
@@ -115,6 +118,9 @@ window.WISHLIST_ITEMS = [
     notes: "", link: "https://a.co/d/0bPKiOpE" },
 
   { id: "spare-psu", name: "Apevia Prestige 600W 80 Plus Gold Power Supply (ATX-PR600W)", short: "Apevia 600W PSU", tagline: "600W, 80 Plus Gold",
+    images: ["https://m.media-amazon.com/images/I/61zlrRfNtFL._AC_SX355_.jpg",
+      "https://m.media-amazon.com/images/I/61dUM29HfNL._AC_SY355_.jpg",
+      "https://m.media-amazon.com/images/I/518ecmMzOwL._AC_SY450_.jpg"],
     price: "$51.99", priority: "standard",
     stores: [{ name: "Amazon", price: "$51.99", link: "https://a.co/d/0ifaXZ7w" }],
     version: [["Model", "ATX-PR600W"], ["Power", "600W, 80 Plus Gold"], ["Connectors", "1 x 24-pin, 1 x 8-pin CPU, 4 x PCI-e 6+2, 4 x SATA"]],
