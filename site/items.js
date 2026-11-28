@@ -42,23 +42,23 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Non-Apple phones, broken iPhones, and Plus or Pro Max models.",
     notes: "", link: "https://www.apple.com/shop/buy-iphone/iphone-18-pro/6.3-inch-display-256gb-black-unlocked" },
 
-  { id: "macbook", name: "MacBook Pro 14-inch (M6, Space Black)", short: "MacBook Pro 14-inch", tagline: "M6, 24GB, 1TB, Space Black",
+  { id: "macbook", name: "MacBook Pro 14-inch (M6, Space Black)", short: "MacBook Pro 14-inch", tagline: "M6, 24GB, 1TB, Space Black", badge: "Amazon deal",
     images: ["https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1791280428475",
       "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-finish-select-202610-14inch-spaceblack?wid=5120&hei=3280&fmt=webp&qlt=90&.v=aXlkdGF0T0RUUVdDckNLaUc0OEE0MEhGUTRkVVZndC9KWVVLOUdiOXdHbFRUUTNjeHpBQ2xlWU1qZ2FZVVlxYzRmRTZ3YnV6NGtLcENrcTFmd0VGckVvbDF6d2tlR0VmV2RIWCtmOCtid1czZXVXV1c0YmpUU3ozTnlwWXlrUjhac0N0R1I1WjVLaWpwaDBWekNtTmxn&traceId=1",
       "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-finish-select-202610-14inch-spaceblack_AV3?wid=5120&hei=3280&fmt=webp&qlt=90&.v=aXlkdGF0T0RUUVdDckNLaUc0OEE0MEhGUTRkVVZndC9KWVVLOUdiOXdHbFRUUTNjeHpBQ2xlWU1qZ2FZVVlxY29xbGU4dEZRUmMxczltR3FlRDU1d1FPSHBTMDVNTCtFMWdCbVRyd3l2VzlOU1YvbEhQdCtlZmMrckc2K3RtQzRhUGRzYld3U091Q1VrT0lleDcvOXJR&traceId=1"],
     fill: true,
-    price: "$2,199.00", priority: "high",
+    price: "$1,949.00", priority: "high",
     split: true,
     stores: [
       { name: "Apple", price: "$2,199.00", link: "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage" },
-      { name: "Amazon", price: "$2,199.00", link: "https://a.co/d/00ozvkEw" }
+      { name: "Amazon", price: "$1,949.00", link: "https://a.co/d/00ozvkEw" }
     ],
     version: [["Size", "14-inch"], ["Chip", "Apple M6 (12-core CPU, 12-core GPU)"], ["Memory", "24GB"], ["Storage", "1TB"], ["Color", "Space Black"]],
     why: "Mine is old, slow, and loud, and has poor battery life. It is at least 7 years old and feels that way too. I would use a new one for personal use, school, possibly games, and business stuff. It is true that I can do all of those things now, but not without some difficulty.",
     whyThis: "I chose this color because I like it the best, 24GB RAM because it is only +$200 over 16GB (which is great in this economy), and 14-inch because I prefer the portability of smaller laptops.",
     substitutes: "Any 13- or 14-inch MacBook Pro with an M1 or newer, in good or better condition.",
     unacceptable: "Any MacBook with an Intel chip, with less than 16GB of RAM, or with significant damage. Also any non-Apple laptop.",
-    notes: "", link: "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage" },
+    notes: "Amazon price is $1,949.00, 11% off the $2,199.00 list price.", link: "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage" },
 
   { id: "screwdriver", name: "Fanttik E2 Ultra Electric Screwdriver (Grey)", short: "Fanttik E2 Ultra", tagline: "Electric screwdriver", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/71aImxzOWZL._AC_SL1500_.jpg",
