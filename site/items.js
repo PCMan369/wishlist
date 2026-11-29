@@ -8,6 +8,8 @@
    badge       a small label such as "Black Friday price" (optional)
    images      list of photo URLs; the first is the cover. People can swipe through the rest.
    price       the price you'd pay (a string like "$52.99")
+   beneficial  1 to 10: how much it would help your work. Used only for the "Most beneficial" sort (optional)
+   want        1 to 10: how much you'd enjoy it. Used only for the "Most wanted" sort (optional)
    priority    "critical" (Most wanted) | "high" (Would love) | "standard" (Nice to have) | "discretionary" (Optional)
    split       true lets several people chip in (shows a progress bar and amounts)
    stores      [{ name, price, link }, ...] one row per store; the lowest price is marked
@@ -25,7 +27,7 @@
    link        main product page (used when there is no stores list)
    ===================================================== */
 window.WISHLIST_ITEMS = [
-  { id: "iphone", name: "iPhone 18 Pro, 256GB (Black, Unlocked)", short: "iPhone 18 Pro", tagline: "256GB, Black, unlocked",
+  { id: "iphone", beneficial: 10, want: 10, name: "iPhone 18 Pro, 256GB (Black, Unlocked)", short: "iPhone 18 Pro", tagline: "256GB, Black, unlocked",
     images: ["https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-202609-6-3inch-black?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1787003534949",
       "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-202609-6-3inch-black_AV2?wid=5120&hei=2880&fmt=webp&qlt=90&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCYTBPcjFUQzN2eEEzbTlaeVZmVmk4UDFzS1BRRzA4NTJUci9vckVTY21rMzFpZXI3TzRVNFlCMkNIUFdtczRsaFE3b3pFWnhZZ2g0M0pRR0pEdHVSRUhOWndGa21oeDRMUFpMS1Q1YVdyV3ZVZ29LbmZmVHFFT3J2WVBRVVhBa0VR&traceId=1"],
     fill: true,
@@ -42,7 +44,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Non-Apple phones, broken iPhones, and Plus or Pro Max models.",
     notes: "", link: "https://www.apple.com/shop/buy-iphone/iphone-18-pro/6.3-inch-display-256gb-black-unlocked" },
 
-  { id: "macbook", name: "MacBook Pro 14-inch (M6, Space Black)", short: "MacBook Pro 14-inch", tagline: "M6, 24GB, 1TB, Space Black", badge: "Amazon deal",
+  { id: "macbook", beneficial: 8, want: 9, name: "MacBook Pro 14-inch (M6, Space Black)", short: "MacBook Pro 14-inch", tagline: "M6, 24GB, 1TB, Space Black", badge: "Amazon deal",
     images: ["https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1791280428475",
       "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-finish-select-202610-14inch-spaceblack?wid=5120&hei=3280&fmt=webp&qlt=90&.v=aXlkdGF0T0RUUVdDckNLaUc0OEE0MEhGUTRkVVZndC9KWVVLOUdiOXdHbFRUUTNjeHpBQ2xlWU1qZ2FZVVlxYzRmRTZ3YnV6NGtLcENrcTFmd0VGckVvbDF6d2tlR0VmV2RIWCtmOCtid1czZXVXV1c0YmpUU3ozTnlwWXlrUjhac0N0R1I1WjVLaWpwaDBWekNtTmxn&traceId=1",
       "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-finish-select-202610-14inch-spaceblack_AV3?wid=5120&hei=3280&fmt=webp&qlt=90&.v=aXlkdGF0T0RUUVdDckNLaUc0OEE0MEhGUTRkVVZndC9KWVVLOUdiOXdHbFRUUTNjeHpBQ2xlWU1qZ2FZVVlxY29xbGU4dEZRUmMxczltR3FlRDU1d1FPSHBTMDVNTCtFMWdCbVRyd3l2VzlOU1YvbEhQdCtlZmMrckc2K3RtQzRhUGRzYld3U091Q1VrT0lleDcvOXJR&traceId=1"],
@@ -60,7 +62,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Any MacBook with an Intel chip, with less than 16GB of RAM, or with significant damage. Also any non-Apple laptop.",
     notes: "Amazon price is $1,949.00, 11% off the $2,199.00 list price.", link: "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage" },
 
-  { id: "screwdriver", name: "Fanttik E2 Ultra Electric Screwdriver (Grey)", short: "Fanttik E2 Ultra", tagline: "Electric screwdriver", badge: "Cyber Monday deal",
+  { id: "screwdriver", beneficial: 4, want: 4, name: "Fanttik E2 Ultra Electric Screwdriver (Grey)", short: "Fanttik E2 Ultra", tagline: "Electric screwdriver", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/71aImxzOWZL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71qKzpWP1pL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71m7BLLFryL._AC_SL1500_.jpg",
@@ -74,7 +76,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Any model that is wired, is slow, does not have adjustable torque, or does not come with various bits, especially Phillips heads.",
     notes: "Cyber Monday deal: $49.99, 38% off the list price of $79.99.", link: "https://www.amazon.com/dp/B0DSVKLNQR" },
 
-  { id: "air-duster", name: "Fanttik B10 Pro Max Electric Air Duster with Powerbank (Grey)", short: "Fanttik B10 Pro Max", tagline: "Electric air duster", badge: "Cyber Monday deal",
+  { id: "air-duster", beneficial: 7, want: 8, name: "Fanttik B10 Pro Max Electric Air Duster with Powerbank (Grey)", short: "Fanttik B10 Pro Max", tagline: "Electric air duster", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/61DtOwQAXlL._AC_SX466_.jpg",
       "https://m.media-amazon.com/images/I/71A34F7mRPL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/61Sd2GmLbFL._AC_SL1500_.jpg"],
@@ -87,7 +89,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Any wired, weak, or used model.",
     notes: "Cyber Monday deal: $44.99, 44% off the list price of $79.99.", link: "https://a.co/d/042eOTYC" },
 
-  { id: "test-ssd", name: "500GB SATA SSD (known-good test drive)", short: "500GB SATA SSD", tagline: "For troubleshooting and testing",
+  { id: "test-ssd", beneficial: 6, want: 7, name: "500GB SATA SSD (known-good test drive)", short: "500GB SATA SSD", tagline: "For troubleshooting and testing",
     images: ["https://i.ebayimg.com/images/g/C3MAAeSwFD1rCqs-/s-l1600.jpg",
       "https://i.ebayimg.com/images/g/IjsAAeSwXRNq9mJT/s-l400.jpg",
       "https://i.ebayimg.com/images/g/HsUAAOSwLBJju852/s-l1600.jpg"],
@@ -104,7 +106,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Drives with poor health, or very small drives.",
     notes: "Three listings, so pick whichever is available.", link: "https://www.ebay.com/itm/920194012229" },
 
-  { id: "psu-tester", name: "8-in-1 ATX Power Supply Tester (LCD)", short: "PSU tester", tagline: "ATX power supply tester with LCD",
+  { id: "psu-tester", beneficial: 1, want: 1, name: "8-in-1 ATX Power Supply Tester (LCD)", short: "PSU tester", tagline: "ATX power supply tester with LCD",
     images: ["https://m.media-amazon.com/images/I/7177m9v4lkL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/711XnMBCaiL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/81x4dTERoIL._AC_SL1500_.jpg"],
@@ -117,7 +119,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Testers with only indicator lights or no voltage readout.",
     notes: "", link: "https://a.co/d/0bPKiOpE" },
 
-  { id: "spare-psu", name: "Apevia Prestige 600W 80 Plus Gold Power Supply (ATX-PR600W)", short: "Apevia 600W PSU", tagline: "600W, 80 Plus Gold",
+  { id: "spare-psu", beneficial: 3, want: 2, name: "Apevia Prestige 600W 80 Plus Gold Power Supply (ATX-PR600W)", short: "Apevia 600W PSU", tagline: "600W, 80 Plus Gold",
     images: ["https://m.media-amazon.com/images/I/61zlrRfNtFL._AC_SL1224_.jpg",
       "https://m.media-amazon.com/images/I/61dUM29HfNL._AC_SL1388_.jpg",
       "https://m.media-amazon.com/images/I/518ecmMzOwL._AC_SL1068_.jpg"],
@@ -130,7 +132,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Used power supplies, or ones under 500W.",
     notes: "", link: "https://a.co/d/0ifaXZ7w" },
 
-  { id: "usb-drives", name: "Lexar JumpDrive A30E 64GB USB 3.2 Flash Drive, 3-Pack", short: "Lexar 64GB drives", tagline: "3-pack, USB 3.2", badge: "Cyber Monday deal",
+  { id: "usb-drives", beneficial: 9, want: 5, name: "Lexar JumpDrive A30E 64GB USB 3.2 Flash Drive, 3-Pack", short: "Lexar 64GB drives", tagline: "3-pack, USB 3.2", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/61nhW-Moj8L._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/61GYdNNhsSL._AC_SL1500_.jpg"],
     price: "$28.89", priority: "standard",
@@ -142,7 +144,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "USB 2.0 drives or no-name brands.",
     notes: "Cyber Monday deal: $28.89, 15% off the list price of $33.99.", link: "https://a.co/d/0iPGNyLy" },
 
-  { id: "drive-adapter", name: "AOKO NVMe and SATA to USB-C Drive Adapter (M.2 and 2.5-inch)", short: "AOKO drive adapter", tagline: "NVMe, M.2 SATA and 2.5-inch SATA to USB", badge: "Cyber Monday deal",
+  { id: "drive-adapter", beneficial: 5, want: 6, name: "AOKO NVMe and SATA to USB-C Drive Adapter (M.2 and 2.5-inch)", short: "AOKO drive adapter", tagline: "NVMe, M.2 SATA and 2.5-inch SATA to USB", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/61h8RffX0GL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/61aY7iJOQbL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71o6AB8nVRL._AC_SL1500_.jpg"],
@@ -155,7 +157,7 @@ window.WISHLIST_ITEMS = [
     unacceptable: "Adapters that support only one drive type, or only USB 2.0 speeds.",
     notes: "Cyber Monday deal: $23.19, 20% off the typical $28.99.", link: "https://a.co/d/0fss1UfA" },
 
-  { id: "thermal-pads", name: "Aairhut 13 W/mK Thermal Pads, 4-Pack Assorted Thicknesses (100 x 100 mm)", short: "Aairhut thermal pads", tagline: "13 W/mK, 0.5 to 2mm assortment", badge: "Cyber Monday deal",
+  { id: "thermal-pads", beneficial: 2, want: 3, name: "Aairhut 13 W/mK Thermal Pads, 4-Pack Assorted Thicknesses (100 x 100 mm)", short: "Aairhut thermal pads", tagline: "13 W/mK, 0.5 to 2mm assortment", badge: "Cyber Monday deal",
     images: ["https://m.media-amazon.com/images/I/61mxayD8A+L._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71MnAtpP4fL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71tVs1PIjPL._AC_SL1500_.jpg"],

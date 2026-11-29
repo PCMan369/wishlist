@@ -304,11 +304,14 @@ const TIERS = [
   { id: "mid", label: "$100–$999", test: p => p >= 100 && p < 1000 },
   { id: "big", label: "$1,000 and up", test: p => p >= 1000 }
 ];
+// "Most beneficial" and "Most wanted" are sorts, not filters: they show every real item, highest score first.
+const SORTS = [{ id: "sort-beneficial", key: "beneficial", other: "want", label: "Most beneficial" }, { id: "sort-want", key: "want", other: "beneficial", label: "Most wanted" }];
 function renderChips() {
   const box = $("#chips");
   if (ITEMS.length < 3) { box.hidden = true; return; }
   const chips = [{ id: "all", label: "All" }];
   if (!recipient) chips.push({ id: "open", label: "Still available" });
+  SORTS.forEach(so => { if (ITEMS.some(it => !it.joke && it[so.key] > 0)) chips.push(so); });
   TIERS.filter(t => ITEMS.some(it => it.priceN > 0 && t.test(it.priceN))).forEach(t => chips.push(t));
   if (!chips.some(c => c.id === filter)) filter = "all";
   box.innerHTML = chips.map(c => `<button type="button" class="pill-btn" data-filter="${c.id}" aria-pressed="${c.id === filter}">${esc(c.label)}</button>`).join("");
@@ -409,9 +412,11 @@ function tileHtml(it, i) {
 function renderList(animate) {
   fadeOn = !!animate;
   const tier = TIERS.find(t => t.id === filter);
-  const items = ITEMS.filter(it => filter === "open" ? !takenOf(it) : tier ? (it.priceN > 0 && tier.test(it.priceN)) : true);
+  const so = SORTS.find(x => x.id === filter);
+  const items = ITEMS.filter(it => so ? !it.joke : filter === "open" ? !takenOf(it) : tier ? (it.priceN > 0 && tier.test(it.priceN)) : true);
   // Still-available items first, then by how much he wants them, then in the order written.
-  items.sort((a, b) => takenOf(a) - takenOf(b) || (RANK[a.priority] ?? 9) - (RANK[b.priority] ?? 9) || a.idx - b.idx);
+  if (so) items.sort((a, b) => takenOf(a) - takenOf(b) || (b[so.key] || 0) - (a[so.key] || 0) || (b[so.other] || 0) - (a[so.other] || 0) || a.idx - b.idx);
+  else items.sort((a, b) => takenOf(a) - takenOf(b) || (RANK[a.priority] ?? 9) - (RANK[b.priority] ?? 9) || a.idx - b.idx);
 
   let html = "";
   if (!items.length) {
