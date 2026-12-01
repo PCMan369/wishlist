@@ -326,3 +326,9 @@ input:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
 .mrows a{flex:1;display:flex;justify-content:space-between;gap:12px;color:var(--ink);text-decoration:none;padding:6px 0}
 .mrows b{font-weight:400;color:var(--muted)}
 .mrows .x{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* Private-view indicators: shown only on a device set to hide claims. */
+.gate-mode{margin:0;font-size:14px;color:var(--muted);text-align:center}
+.mode-tag{border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 14px;white-space:nowrap;color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.mode-tag[hidden],.gate-mode[hidden]{display:none}
+@media (max-width:760px){.mode-tag{margin-top:8px}}

@@ -31,6 +31,7 @@
     <label class="sr-only" for="gatePw">Password</label>
     <input id="gatePw" type="password" placeholder="Password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go">
     <label class="keep"><input type="checkbox" id="gateKeep"><span>Keep me signed in on this device</span></label>
+    <p id="gateMode" class="gate-mode" hidden>Private view: claims are hidden on this device.</p>
     <p id="gateErr" class="gate-err" role="alert"></p>
     <button class="btn primary full" type="submit">Open the list</button>
     <p class="mini center">Leave it unchecked on a shared computer.</p>
@@ -45,6 +46,7 @@
     <div class="bar-in">
       <span class="brand" id="brand"></span>
       <nav class="filters" id="chips" aria-label="Filter items"></nav>
+      <span class="mode-tag mono" id="modeTag" hidden>Private view</span>
       <span class="count-pill mono" id="countdown"></span>
     </div>
   </header>

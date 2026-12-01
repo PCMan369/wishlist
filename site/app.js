@@ -92,6 +92,7 @@ async function boot() {
     history.replaceState(null, "", location.pathname + (q ? "?" + q : "") + location.hash);
   }
   recipient = LS.get("wl_recipient") === "1";
+  $("#gateMode").hidden = !recipient; // Only shows on a device in the private view.
 
   // Invite links can carry the password: https://site/#key=password
   let linkKey = "";
@@ -269,6 +270,7 @@ function renderChrome() {
   const name = C.name || "Jacob", { n, date } = daysLeft();
   document.title = `${name}'s Birthday Wishlist`;
   $("#brand").textContent = `${name}'s list`;
+  $("#modeTag").hidden = !recipient;
   const pretty = date.toLocaleDateString("en-US", { month: "short", day: "numeric" });
   $("#countdown").innerHTML = n > 1 ? `${n} days<span class="hide-sm"> · ${esc(pretty)}</span>`
     : n === 1 ? `Tomorrow<span class="hide-sm"> · ${esc(pretty)}</span>`
