@@ -6,7 +6,7 @@
 window.WISHLIST_CONFIG = {
   name: "Jacob",
   birthday: { year: 2026, month: 12, day: 30 },
-  lastUpdated: "2026-11-19",   // YYYY-MM-DD. Shown in the footer. Change it when you edit the list.
+  lastUpdated: "2026-12-01",   // YYYY-MM-DD. Shown in the footer. Change it when you edit the list.
 
   // The thin bar under the top menu, and the closing note at the bottom of the page.
   stripText: "A gift is not required. Anything from the list is appreciated.",
@@ -34,7 +34,7 @@ window.WISHLIST_CONFIG = {
   // FIREBASE (stores who is buying what). Paste the four values from SETUP.md step 2.
   // While apiKey is "", the site runs in preview mode and claims only save on your own device.
   firebase: {
-    apiKey: "AIzaSyDv1bUX0NG2422t6W3FrAPfC__f3q_7w_0",
+    apiKey: "AIzaSyDv1bUX0NG2422t6W3FrAPfC__f3q_7w0",
     authDomain: "jacob-wishlist.firebaseapp.com",
     projectId: "jacob-wishlist",
     appId: "1:562842519666:web:429bfa38ca322e55a25aeb"
